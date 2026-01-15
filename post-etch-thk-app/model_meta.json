@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-01-13T01:16:07.074207",
+  "target": "Post Thk",
+  "features_num": [
+    "Inc Thk",
+    "Etch Time",
+    "Q_ER_mean",
+    "Q_ER_CV"
+  ],
+  "features_cat": [
+    "Chamber"
+  ],
+  "INC_TARGET": 720,
+  "POST_TARGET": 60,
+  "TIME_TOL_SEC": 0.5,
+  "units": {
+    "Inc Thk": "\u00c5",
+    "Etch Time": "s",
+    "Q_ER_mean": "\u00c5/s",
+    "Q_ER_CV": "unitless",
+    "Post Thk": "\u00c5"
+  }
+}
