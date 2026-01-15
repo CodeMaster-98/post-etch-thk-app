@@ -8,6 +8,14 @@ import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 
+from pathlib import Path
+import joblib
+
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_FILE = BASE_DIR / "model.pkl"
+
+model = joblib.load(MODEL_FILE)
+
 
 # =============================
 # Page config
@@ -446,3 +454,4 @@ if st.button("Predict"):
         st.dataframe(hist.tail(200))
 else:
     st.info("Enter inputs and click **Predict** to generate prediction, action, and charts.")
+
